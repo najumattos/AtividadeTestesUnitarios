@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="SistemaEscolarEVendas.Tests/SistemaEscolarEVendas.Tests.csproj" />
+  <Project Path="SistemaEscolarEVendas/SistemaEscolarEVendas.csproj" />
+</Solution>

@@ -1,0 +1,11 @@
+C:\Users\Barreto\Desktop\AtividadeTestesUnitarios\SistemaEscolarEVendas\bin\Debug\net10.0\SistemaEscolarEVendas.deps.json
+C:\Users\Barreto\Desktop\AtividadeTestesUnitarios\SistemaEscolarEVendas\bin\Debug\net10.0\SistemaEscolarEVendas.dll
+C:\Users\Barreto\Desktop\AtividadeTestesUnitarios\SistemaEscolarEVendas\bin\Debug\net10.0\SistemaEscolarEVendas.pdb
+C:\Users\Barreto\Desktop\AtividadeTestesUnitarios\SistemaEscolarEVendas\obj\Debug\net10.0\SistemaEscolarEVendas.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Barreto\Desktop\AtividadeTestesUnitarios\SistemaEscolarEVendas\obj\Debug\net10.0\SistemaEscolarEVendas.AssemblyInfoInputs.cache
+C:\Users\Barreto\Desktop\AtividadeTestesUnitarios\SistemaEscolarEVendas\obj\Debug\net10.0\SistemaEscolarEVendas.AssemblyInfo.cs
+C:\Users\Barreto\Desktop\AtividadeTestesUnitarios\SistemaEscolarEVendas\obj\Debug\net10.0\SistemaEscolarEVendas.csproj.CoreCompileInputs.cache
+C:\Users\Barreto\Desktop\AtividadeTestesUnitarios\SistemaEscolarEVendas\obj\Debug\net10.0\SistemaEscolarEVendas.dll
+C:\Users\Barreto\Desktop\AtividadeTestesUnitarios\SistemaEscolarEVendas\obj\Debug\net10.0\refint\SistemaEscolarEVendas.dll
+C:\Users\Barreto\Desktop\AtividadeTestesUnitarios\SistemaEscolarEVendas\obj\Debug\net10.0\SistemaEscolarEVendas.pdb
+C:\Users\Barreto\Desktop\AtividadeTestesUnitarios\SistemaEscolarEVendas\obj\Debug\net10.0\ref\SistemaEscolarEVendas.dll
